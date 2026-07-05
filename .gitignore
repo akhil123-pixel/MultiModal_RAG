@@ -1,0 +1,6 @@
+.env
+.ipynb_checkpoints/
+__pycache__/
+extract_cells.py
+patch_notebook.py
+run_and_cleanup.py
